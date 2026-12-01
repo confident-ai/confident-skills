@@ -1,0 +1,21 @@
+{
+  "name": "confident-platform",
+  "displayName": "Confident AI Platform",
+  "version": "1.0.0",
+  "description": "Skills for using the Confident AI web app: find out why an AI app is failing with failure modes, and what each control on the page does.",
+  "author": {
+    "name": "Confident AI",
+    "email": "open-source@confident-ai.com"
+  },
+  "homepage": "https://www.confident-ai.com",
+  "repository": "https://github.com/confident-ai/confident-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "confident-ai",
+    "web-app",
+    "failure-modes",
+    "error-analysis",
+    "observability"
+  ],
+  "skills": "./skills/"
+}
