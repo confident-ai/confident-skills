@@ -47,6 +47,8 @@ Onboard me to Confident AI. Read and follow https://raw.githubusercontent.com/co
   run the agent beside it, and verify the connection with a ping.
 - **Platform management:** use the `confident-ai` SDK to manage organizations,
   projects, members, roles, governance policies, and API keys.
+- **Using the web app:** learn how to find out why your AI app is failing with
+  failure modes, and what each control on the page does.
 
 ## Plugins
 
@@ -59,6 +61,7 @@ project needs.
 | [`confident-trace`](plugins/confident-trace) | `confident-tracing`, `confident-otel`, `confident-migrate-langfuse` | Instrument AI applications, configure trace export, and migrate from Langfuse. |
 | [`confident-eval-setup`](plugins/confident-eval-setup) | `confident-eval-setup`, `confident-agent-handler` | Connect your app, with or without an endpoint, and upload a dataset so Confident AI can evaluate it. Needs the Confident AI MCP server. |
 | [`confident-client`](plugins/confident-client) | `confident-client` | Work with the Confident AI platform through its SDK. |
+| [`confident-platform`](plugins/confident-platform) | `confident-failure-modes` | Learn how to use the Confident AI web app, one page at a time. |
 
 ## Install
 
@@ -70,6 +73,7 @@ project needs.
 /plugin install confident-trace@confident-skills
 /plugin install confident-eval-setup@confident-skills
 /plugin install confident-client@confident-skills
+/plugin install confident-platform@confident-skills
 ```
 
 ### Codex
@@ -79,7 +83,8 @@ codex plugin marketplace add confident-ai/confident-skills
 ```
 
 Then run `/plugins` in Codex and install `confident-onboard`,
-`confident-trace`, `confident-eval-setup`, or `confident-client`.
+`confident-trace`, `confident-eval-setup`, `confident-client`, or
+`confident-platform`.
 
 ### Cursor
 
@@ -102,7 +107,7 @@ cp -r confident-skills/plugins/confident-trace ~/.cursor/plugins/local/
 | Directory | Contents |
 | --- | --- |
 | `plugins/` | Installable plugins, agent manifests, skills, references, and templates. |
-| `skills/` | Shared skills that span the platform. |
+| `skills/` | A pointer to the platform skills, which live in `plugins/confident-platform/`. |
 | `.claude-plugin/` | Claude Code marketplace manifest. |
 | `.cursor-plugin/` | Cursor marketplace manifest. |
 | `.agents/plugins/` | Codex marketplace manifest. |

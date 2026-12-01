@@ -1,8 +1,15 @@
 # Platform skills
 
-This folder is for skills that span the Confident AI platform, not one SDK.
+Skills that teach how to use the Confident AI web app, rather than one SDK,
+live in the `confident-platform` plugin, under
+[`plugins/confident-platform/skills/`](../plugins/confident-platform/skills).
+They are installed like every other skill in this repository.
 
-A skill for one SDK belongs in that SDK's plugin, under
-`plugins/<plugin>/skills/`.
+Each one says, in its frontmatter:
 
-There are no platform skills yet.
+- `metadata.ask`: the sentence a person pastes to be walked through it, as in
+  `<ask> Read and follow <the skill's raw URL>`.
+- `metadata.covers`: the parts of the app it teaches, such as
+  `surface:failure-modes`.
+
+`scripts/validate.py` checks both.
