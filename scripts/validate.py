@@ -13,8 +13,9 @@ PLUGINS = {
     "confident-eval-setup",
     "confident-platform",
 }
-# Its skills teach the web app itself, so each says what to ask for and which
-# surfaces of the app it covers.
+# Its skills teach the web app itself. They are generated from the app's own
+# description of its pages, so each says so, along with what to ask for and
+# which surfaces of the app it covers.
 PLATFORM_PLUGIN = "confident-platform"
 COVERS_ENTRY = re.compile(r"^surface:[a-z0-9]+(-[a-z0-9]+)*$")
 MARKETPLACES = [
@@ -89,6 +90,8 @@ def check_platform_skill(path):
         return
     if not metadata.get("ask"):
         errors.append(f"{rel}: metadata.ask is missing; it is the sentence a person pastes to use the skill")
+    if not metadata.get("generated"):
+        errors.append(f"{rel}: metadata.generated is missing; platform skills are generated, not written here")
     covers = [entry.strip() for entry in metadata.get("covers", "").split(",") if entry.strip()]
     if not covers:
         errors.append(f"{rel}: metadata.covers is missing; list what it teaches, such as surface:failure-modes")
