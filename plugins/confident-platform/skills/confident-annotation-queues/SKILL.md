@@ -4,15 +4,17 @@
 # Render it again with pnpm --filter @confident/backend semantic-layer:generate
 name: confident-annotation-queues
 description: >
-  Use annotation queues in the Confident AI web app to have people review an
-  AI application's output: create a queue, add traces, spans or threads to it,
-  assign them, and annotate them one at a time. TRIGGER when the user asks how
-  to create an annotation queue, how to add traces, spans, threads or test
-  cases to a queue, how to assign queued items to people, how to annotate,
-  defer or submit an item, or what a control on the Queues, Queue annotator or
-  Queue details page means in Confident AI. DO NOT TRIGGER to change the
-  user's code, send traces or set up evals; other Confident AI skills cover
-  those.
+  Use the Annotation queues page in the Confident AI web app to have people
+  review an AI application's output: find or create a queue, fill it with
+  traces, spans or threads, step through its items and annotate them, assign
+  items to people, and see how far each annotator has got. TRIGGER when the
+  user asks how to use the Annotation queues page, what an annotation queue is
+  for, how to create or find a queue, how to add traces, spans, threads or
+  test cases to one, how to move between items and annotate, defer or submit
+  them, how to assign queued items or check annotators' progress, or what a
+  control on the Queues, Queue annotator or Queue details page means in
+  Confident AI. DO NOT TRIGGER to change the user's code, send traces or set
+  up evals; other Confident AI skills cover those.
 license: Apache-2.0
 metadata:
   author: Confident AI
@@ -20,7 +22,7 @@ metadata:
   category: platform
   tags: "confident-ai, web-app, annotation-queues"
   compatibility: "Describes the Confident AI web app. A coding agent can explain these steps but cannot press the buttons; the user does that in the app."
-  ask: "Show me how to set up an annotation queue and annotate its items in Confident AI."
+  ask: "Show me how to use annotation queues in Confident AI."
   covers: "surface:annotation-queues, surface:annotation-queue, surface:annotation-queue-details"
   generated: "Rendered from the Confident AI web app's own description of its pages. Do not edit by hand."
 ---
@@ -53,49 +55,42 @@ Everything here happens in the Confident AI web app. Name each control exactly a
 
 Queues is the first page of the Annotate section. Its table lists the project's queues with their type, tags and progress.
 
-### 2. Create a queue
+### 2. Find a queue
+
+- **Search by name** (the toolbar above the table): Searches the queues by name.
+- **All types** (the toolbar above the table): Narrows the table to trace, span, thread or test case queues.
+- **Columns** (the toolbar above the table): Chooses which columns the table shows. The button also shows how many are on.
+
+Clicking a row opens that queue's annotator.
+
+### 3. Create a queue
 
 - **Create Queue** (the toolbar above the table): Opens a dialog to name a new queue and pick whether it holds traces, spans, threads or test cases.
+- **Select annotation form...** (the page of a queue that has no form): Picks the annotation form the queue's items are annotated with.
 
-The dialog asks for a name, a queue type and a form. The form starts on the project's default annotation form. Creating the queue opens its annotator, which is empty.
+The dialog also asks for a form, and starts on the project's default annotation form. Creating the queue opens its annotator, which is empty. The form picker shows in place of the annotation panel only when the queue has no form, and a picked form cannot be changed.
 
-### 3. Add items
+### 4. Fill the queue
 
 - **Find Items to Annotate** (the page of an empty queue): Opens the list of traces, spans or threads to add to the queue. A queue of test cases opens the traces page instead.
 - **Add traces** (the bar above the item): Opens a drawer listing the project's traces, spans or threads to check and add to the queue. The last word follows the queue's type.
 
-The first button shows only while the queue is empty, and the second stays in the bar above the item. Check rows in the drawer and add them. A dialog then confirms the queue and says how many of the checked rows are already in it. A test case queue has no drawer to add from: its bar has no add button, and the empty queue's button leads to the traces page.
+The first button shows only while the queue is empty, and the second stays in the bar above the item. Check rows in the drawer and add them. A dialog then says how many of the checked rows are already in the queue. A test case queue has no add button in its bar.
 
-### 4. Pick a form, if the queue has none
+### 5. Move between items
 
-- **Select annotation form...** (the page of a queue that has no form): Picks the annotation form the queue's items are annotated with.
-
-This shows in place of the annotation panel only when the queue was created without a form. Once a form is picked it cannot be changed.
-
-### 5. Assign items to people
-
-- **Queue details** (the side nav panel of an open queue): Opens the queue's details: its name, form and tags, the table of queued items and the annotators.
-- **Queued Items** (the tabs): Shows the table of items in the queue, with each one's status, assignee and annotations.
-- **More actions** (the toolbar of the Queued Items tab): Opens a menu of actions on the checked or filtered items: Add to dataset, Evaluate and Export as CSV, then Assign, Unassign, Mark and Remove for the checked ones.
-- **Assign** (the More actions menu): Opens a dialog to assign the checked items to a project member. The row also shows how many are checked.
-
-Check the rows to assign before opening the menu. Each person then finds their items under Assigned to me in the annotator.
-
-### 6. Choose which items to step through
-
-- **Queue annotator** (the side nav panel of an open queue): Opens this page.
 - **All items** (the bar above the item): Chooses which items to step through: All items, Pending, Draft, Deferred, Completed or Assigned to me.
 - **Item 1** (the bar above the item): The strip of squares, one per item and coloured by status. Clicking a square jumps to that item.
 
-### 7. Annotate the item
+### 6. Read and annotate an item
 
 - **View more details** (the header of the item): Opens the item's full trace, span or thread in a side drawer. Reads View test case in a test case queue.
 - **Auto annotate** (the annotation panel): Has AI fill in the form's selected fields for this item, as a draft to review.
 - **Failure mode** (the annotation panel): Opens a dialog to tag the annotation with failure modes and their sub modes.
 
-Read the item on the left and fill in the form's fields on the right. Answers are saved as a draft while they are typed, and the bar at the bottom says when the draft is saved.
+The item is on the left and the form's fields are on the right. Answers are saved as a draft while they are typed, and the bar at the bottom says when the draft is saved.
 
-### 8. Submit or defer
+### 7. Submit or defer
 
 - **Submit & next** (the bar at the bottom): Saves the annotation and moves to the next item.
 - **Submit** (the bar at the bottom): Saves the annotation and stays on the item.
@@ -104,19 +99,29 @@ Read the item on the left and fill in the form's fields on the right. Answers ar
 
 A submitted item becomes Completed. Deferring moves on to the next item. The submit buttons stay disabled until something is filled in and no required field is left empty.
 
-### 9. Check progress
+### 8. Manage the queued items
+
+- **Queue details** (the side nav panel of an open queue): Opens the queue's details: its name, form and tags, the table of queued items and the annotators.
+- **Queued Items** (the tabs): Shows the table of items in the queue, with each one's status, assignee and annotations.
+- **Filter queued items** (the Queued Items tab): Narrows the table by properties such as status, assignee or an annotation's answer.
+- **More actions** (the toolbar of the Queued Items tab): Opens a menu of actions on the checked or filtered items: Add to dataset, Evaluate and Export as CSV, then Assign, Unassign, Mark and Remove for the checked ones.
+- **Assign** (the More actions menu): Opens a dialog to assign the checked items to a project member. The row also shows how many are checked.
+
+Check rows before opening the menu to act on just those. Each person finds the items assigned to them under Assigned to me in the annotator.
+
+### 9. See each annotator's progress
 
 - **Annotators** (the tabs): Shows a table of annotators with how many annotations each has made and how many assigned items remain.
-- **Filter queued items** (the Queued Items tab): Narrows the table by properties such as status, assignee or an annotation's answer.
 
-The queue's row on the Queues page shows its progress too.
+The queue's row on the Queues page shows its overall progress too.
+
+### 10. Delete queues
+
+- **Delete queue** (the toolbar above the table): Deletes the checked queues after a confirmation. It is the bin icon, and stays disabled until a row is checked.
 
 ## Other controls
 
-- **Search by name** (the toolbar above the table): Searches the queues by name.
-- **All types** (the toolbar above the table): Narrows the table to trace, span, thread or test case queues.
-- **Delete queue** (the toolbar above the table): Deletes the checked queues after a confirmation. It is the bin icon, and stays disabled until a row is checked.
-- **Columns** (the toolbar above the table): Chooses which columns the table shows. The button also shows how many are on.
+- **Queue annotator** (the side nav panel of an open queue): Opens this page.
 - **Where did it go wrong?** (the header of the item): Opens Mister with this item as context and asks it that question.
 - **Export CSV** (the top of the annotation panel): Downloads the current item and its annotations as a CSV file.
 - **Remove from queue** (the top of the annotation panel): Takes the current item out of the queue after a confirmation. The underlying data is kept.
