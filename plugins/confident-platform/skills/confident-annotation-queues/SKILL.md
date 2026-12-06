@@ -1,4 +1,7 @@
 ---
+# GENERATED FILE. Do not edit it, here or in confident-skills.
+# Source is packages/shared/src/semantic-layer/semantics/annotation-queues.ts in confident-cloud.
+# Render it again with pnpm --filter @confident/backend semantic-layer:generate
 name: confident-annotation-queues
 description: >
   Use annotation queues in the Confident AI web app to have people review an
@@ -22,7 +25,7 @@ metadata:
   generated: "Rendered from the Confident AI web app's own description of its pages. Do not edit by hand."
 ---
 
-<!-- Rendered from the Confident AI web app's own description of its pages. Do not edit by hand. -->
+<!-- GENERATED FILE. Do not edit it, here or in confident-skills. Source is packages/shared/src/semantic-layer/semantics/annotation-queues.ts in confident-cloud. Render it again with pnpm --filter @confident/backend semantic-layer:generate -->
 
 # Confident AI: Annotation queues
 
