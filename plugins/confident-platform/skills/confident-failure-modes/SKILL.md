@@ -52,7 +52,7 @@ The run shows its progress in the list and adds failure modes as it writes them.
 
 ### 3. Change what a run reads, if needed
 
-- **Generation settings** (the gear next to Generate from traces): Chooses what a generation reads: traces, spans or threads, the period, how many with issues to analyse, and which failing evaluations count as an issue.
+- **Generation settings** (the gear next to Generate from traces): Chooses what a generation reads: traces, spans or threads, the period, how many with issues to analyse, and which failing evaluators count as an issue.
 
 ### 4. Read a failure mode
 
@@ -82,12 +82,11 @@ Pasted into a coding agent, the copied document is the brief for fixing the app.
 
 ### 9. Run it on a schedule
 
-- **Automatic generation** (the gear next to Generate from traces): Runs generation on its own once enough new traces with issues have been flagged, checked on a schedule.
-- **Generate automatically** (the Automatic generation dialog): Turns generation on a schedule on or off. The same dialog sets how many new traces with issues start a run and how often to check for them.
+- **Schedule** (the gear next to Generate from traces): Opens the settings for running generation on its own each period, from the traces with issues in that period.
+- **Generate on a schedule?** (the Schedule dialog): Turns scheduled generation on or off. The same dialog sets how often to run, how many traces with issues to analyse per run, and which failing evaluators count.
 
 ## Other controls
 
-- **Connect GitHub** (the gear next to Generate from traces): Connects the repository with the app's code so documents can point at the code behind each failure. Reads Codebase once connected, and is not shown on self-hosted installs.
 - **How to use failure modes** (the heading row of the failure modes list): Offers help with this page: ask Mister, copy a prompt for a coding agent, or copy the skill.
 - **New failure mode** (the top of the failure modes list): Creates a failure mode by hand, without generating.
 - **Search failure modes** (the failure modes list): Searches the list.
