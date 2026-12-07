@@ -113,11 +113,10 @@ In Failure modes list › Generation settings dialog › How many traces to anal
 - **How many traces to analyse?** (input)
 In Failure modes list › Generation settings dialog › Which traces to pick from?:
 - **Which traces to pick from?** (dropdown)
-In Failure modes list › Generation settings dialog:
+In Failure modes list › Generation settings dialog › Additional Configs (folded until opened):
 - **Data model** (selector): What the evaluators ran on: each trace, span or thread. Choices: Trace, Span, Thread.
 - **Sampling** (selector): How traces with issues are picked from the period. Choices: Latest, Random.
-- **Additional Configs** (button)
-- **Additional Configs chevron** (button)
+In Failure modes list › Generation settings dialog:
 - **Save** (button)
 In Failure modes list › Delete this failure mode? dialog:
 - **Delete** (button)
@@ -139,10 +138,9 @@ In Failure modes list › Schedule dialog › How many traces to analyse per run
 - **How many traces to analyse per run?** (input)
 In Failure modes list › Schedule dialog › Which traces to pick from?:
 - **Which traces to pick from?** (dropdown)
-In Failure modes list › Schedule dialog:
+In Failure modes list › Schedule dialog › Additional Configs (folded until opened):
 - **Sampling** (selector): How traces with issues are picked for each run. Choices: Latest, Random.
-- **Additional Configs** (button)
-- **Additional Configs chevron** (button)
+In Failure modes list › Schedule dialog:
 - **Save** (button)
 In Document:
 - **More actions** (menu button)
@@ -154,7 +152,7 @@ In Document:
 - **Title** (editable text)
 - **Description** (editable text)
 - **Add** (button)
-- **Sub-pattern name** (editable text)
+- **a sub-pattern's name** (editable text with no words on it)
 - **Sub-pattern actions** (menu button)
 In Document › Sub-pattern actions menu:
 - **Delete** (menu item): Opens Remove this sub-pattern? dialog.
@@ -172,13 +170,13 @@ In Document › Activity:
 - **{…} annotations** (button)
 In Document › Monitoring:
 - **Review & update** (button): Also reads: Go to evaluator, Create evaluator.
-- **Other suggestion action** (button)
+- **the other action on a suggestion** (button with no words on it)
 - **Older suggestion** (button)
 - **Newer suggestion** (button)
 In Document › Suggested fix:
 - **Suggested fix** (editable text)
 In Document:
-- **Section text** (editable text)
+- **a section's text** (editable text with no words on it)
 - **Expand diagram** (button)
 - **Pan up** (button)
 - **Zoom in** (button)
@@ -188,12 +186,14 @@ In Document:
 - **Pan down** (button)
 - **Zoom out** (button)
 In Document › Evidence:
-- **Evidence** (editable text)
+- **the Evidence section's text** (editable text with no words on it)
+- **an evidence item's heading, which folds and unfolds its excerpts** (button with no words on it)
+- **View trace** (button): Also reads: View span, View thread, View turn in thread.
 - **View more** (button): Also reads: Show less, Loading.
 In Document › Sources:
-- **A source card** (button)
+- **a source card** (button with no words on it)
 In Document › Hotspots:
-- **A hotspot row** (button)
+- **a hotspot row** (button with no words on it)
 In Document › Merge failure mode dialog:
 - **Failure mode to merge** (dropdown): Its annotations and sub modes move to "￼", then it is deleted.
 - **Merge** (button)
@@ -204,6 +204,9 @@ In Document › Annotations drawer:
 - **All** (button): Shows when failureMode.failureSubModes.length > 0.
 - **table** (table)
 In Document › Flagged by drawer:
+- **an evidence item's heading, which folds and unfolds its excerpts** (button)
+- **View span** (button): Also reads: View trace, View thread, View turn in thread.
+- **View more** (button): Also reads: Show less, Loading.
 - **Load more** (button): Shows when occurrences.length > 0 && total !== undefined && occurrences.length < total.
 In Empty page › No failure modes yet:
 - **New Failure Mode** (button): Opens New failure mode dialog.

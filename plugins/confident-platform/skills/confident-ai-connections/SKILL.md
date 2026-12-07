@@ -117,12 +117,12 @@ In table › Delete AI Connection dialog:
 In Add New Connection dialog:
 - **Set up with AI** (text area): Paste a curl command, your API docs, or describe your endpoint and we'll suggest the endpoint, headers, payload and output parsing for you to review.
 ### On the AI Connection page
-- **Unsaved field** (button)
+- **Unsaved field** (button with no words on it)
 - **Save all** (button)
 - **Discard all** (button)
-- **Connection type** (dropdown): Choices: HTTP Response, SSE Streaming, HTTP Streaming, WebSocket, Agent Handler.
+- **Connection type** (dropdown with no words on it): Choices: HTTP Response, SSE Streaming, HTTP Streaming, WebSocket, Agent Handler.
 - **Endpoint URL** (input): Also reads: wss://, https://.
-- **Golden to ping with** (dropdown): Choices: Ping Single-Turn Golden, Ping Multi-Turn Golden.
+- **Golden to ping with** (dropdown with no words on it): Choices: Ping Single-Turn Golden, Ping Multi-Turn Golden.
 In General tab › Name:
 - **Connection Name** (input)
 - **Save** (button)
@@ -174,14 +174,14 @@ In Body tab › Payload:
 - **Cancel** (button)
 - **Save** (button)
 - **Full screen** (button): Also reads: Exit full screen.
-- **Editor** (code editor)
+- **Editor** (code editor with no words on it)
 - **Golden** (button)
 - **Conversational Golden** (button)
 - **Save golden** (button)
 - **Import from dataset** (dropdown)
-- **Test golden** (code editor)
+- **Test golden** (code editor with no words on it)
 - **Run** (button)
-- **Preview** (code editor)
+- **Preview** (code editor with no words on it)
 - **Mode** (selector): Choices: JSON Payload, Code. Shows when payloadModes.length > 1.
 - **Preview Payload** (button)
 - **Edit Goldens** (button): Also reads: Edit Golden, Edit Conversational Golden. Shows when referencedGoldenTypes.length > 0.
@@ -357,9 +357,9 @@ In Output Parsing tab › Generation usage parsing › JSON Key Path tab:
 In Response tab:
 - **Pause** (button)
 - **Play** (button)
-- **Seek** (input)
-- **Playback speed** (button)
-- **Response body** (code editor)
+- **Seek** (input with no words on it)
+- **Playback speed** (button with no words on it)
+- **Response body** (code editor with no words on it)
 In Parsing Status tab:
 - **View transformer** (button): Shows when source?.kind === "transformer" && source.transformer && handleViewTransformer.
 In plain view:
@@ -367,13 +367,13 @@ In plain view:
 - **View trace** (button): Opens Trace drawer.
 - **Fix with AI** (button): Opens Fix with AI drawer.
 In Fix with AI drawer › each collapsible:
-- **Include this change** (checkbox)
+- **Include this change** (checkbox with no words on it)
 - **Copy** (button): Also reads: Copied.
 In Fix with AI drawer:
 - **Discard** (button)
 - **Save changes** (button)
 In Set up with AI drawer › each collapsible:
-- **Include this change** (checkbox)
+- **Include this change** (checkbox with no words on it)
 - **Copy** (button): Also reads: Copied.
 In Set up with AI drawer:
 - **Paste a curl command, API docs, or describe your endpoint…** (input)
@@ -382,7 +382,7 @@ In Set up with AI drawer:
 In Edit Goldens dialog:
 - **Single Turn / Multi Turn** (selector): Choices: Single Turn, Multi Turn. Shows when goldenTypes.length > 1.
 - **Import from dataset** (dropdown)
-- **Golden** (code editor)
+- **Golden** (code editor with no words on it)
 - **Reset** (button)
 - **Persona selector** (embedded)
 - **Cancel** (button)
