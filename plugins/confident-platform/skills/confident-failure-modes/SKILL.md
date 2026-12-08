@@ -72,7 +72,7 @@ A failure mode an analysis suggested waits for review until someone decides. Sub
 ### 6. Start with the worst
 
 - **Sort** (dropdown in Failure modes list): Choices: Severity, Newest first, Oldest first, Recently seen, Name.
-- **Filter** (dropdown in Failure modes list): Choices: Critical, High, Medium, Low, Needs review, Tracked.
+- **Filter** (dropdown in Failure modes list): Choices: Critical, High, Medium, Low, Suggested, Tracked.
 
 ### 7. Keep it from changing
 
@@ -158,7 +158,6 @@ In Document › Sub-pattern actions menu:
 - **Delete** (menu item): Opens Remove this sub-pattern? dialog.
 In Document:
 - **Describe how this variant differs** (editable text)
-- **Dismiss** (button)
 In Document › Reject this sub-pattern? dialog:
 - **Reject** (button)
 In Document › Remove this sub-pattern? dialog:
