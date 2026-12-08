@@ -4,15 +4,18 @@
 # Render it again with pnpm --filter @confident/backend semantic-layer:generate
 name: confident-ai-connections
 description: >
-  Use AI connections in the Confident AI web app to let Confident AI call an
-  AI application over the network: create a connection, set what each request
-  sends and how it is authenticated, say where the output is in the response,
-  and test it with a ping. TRIGGER when the user asks how to use the AI
-  connections page or an AI connection's editor in Confident AI, how to
-  connect their AI app for no-code evaluation, how to set a connection's
-  payload, headers, authentication or output parsing, what a control on those
-  pages means, or why a ping fails. DO NOT TRIGGER to change the user's code,
-  send traces or set up evals; other Confident AI skills cover those.
+  Find your way around the AI connections pages of the Confident AI web app by
+  hand: where each setting of a connection is, what each control means, and
+  the order to fill them in. TRIGGER when the user asks where something is or
+  what a control means on the AI connections page or in an AI connection's
+  editor in Confident AI, or wants to be walked through setting a connection's
+  payload, headers, authentication, output parsing or throttling themselves in
+  the web app. DO NOT TRIGGER to connect or register an app as an AI
+  connection for the user, or to fix one that is inactive or failing its ping
+  (use the confident-eval-setup skill), for an app with no HTTP endpoint,
+  handler mode or an Agent Handler connection (use the confident-agent-handler
+  skill), or to change the user's code or send traces; other Confident AI
+  skills cover those.
 license: Apache-2.0
 metadata:
   author: Confident AI
