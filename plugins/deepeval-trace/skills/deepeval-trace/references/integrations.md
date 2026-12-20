@@ -23,43 +23,43 @@ being installed. Confirm it in the current docs first.
 
 ### Shared coverage
 
-- [SDK and integration coverage](https://github.com/confident-ai/confident-trace/blob/main/README.md)
-- [Python setup and integration guide](https://github.com/confident-ai/confident-trace/blob/main/python/README.md)
-- [TypeScript setup and integration guide](https://github.com/confident-ai/confident-trace/blob/main/typescript/README.md)
-- [Python framework ownership and coverage](https://github.com/confident-ai/confident-trace/blob/main/python/docs/frameworks.md)
-- [Python native integration setup and boundaries](https://github.com/confident-ai/confident-trace/blob/main/python/docs/integrations.md)
-- [Python tested compatibility](https://github.com/confident-ai/confident-trace/blob/main/python/docs/compatibility.md)
+- [SDK and integration coverage](https://github.com/confident-ai/deepeval-trace/blob/main/README.md)
+- [Python setup and integration guide](https://github.com/confident-ai/deepeval-trace/blob/main/python/README.md)
+- [TypeScript setup and integration guide](https://github.com/confident-ai/deepeval-trace/blob/main/typescript/README.md)
+- [Python framework ownership and coverage](https://github.com/confident-ai/deepeval-trace/blob/main/python/docs/frameworks.md)
+- [Python native integration setup and boundaries](https://github.com/confident-ai/deepeval-trace/blob/main/python/docs/integrations.md)
+- [Python tested compatibility](https://github.com/confident-ai/deepeval-trace/blob/main/python/docs/compatibility.md)
 
 ### Python
 
 - Providers—OpenAI, Anthropic, Google GenAI, and Bedrock:
-  [Python supported surfaces](https://github.com/confident-ai/confident-trace/blob/main/python/README.md#what-is-supported)
+  [Python supported surfaces](https://github.com/confident-ai/deepeval-trace/blob/main/python/README.md#what-is-supported)
 - LangChain and LangGraph:
-  [Python LangChain and LangGraph setup](https://github.com/confident-ai/confident-trace/blob/main/python/README.md#langchain-langgraph-and-deep-agents)
+  [Python LangChain and LangGraph setup](https://github.com/confident-ai/deepeval-trace/blob/main/python/README.md#langchain-langgraph-and-deep-agents)
 - Google ADK, AgentCore, Microsoft Agent Framework, Pydantic AI, Strands,
   OpenAI Agents, and Claude Agent SDK:
-  [native integration setup and limitations](https://github.com/confident-ai/confident-trace/blob/main/python/docs/integrations.md)
+  [native integration setup and limitations](https://github.com/confident-ai/deepeval-trace/blob/main/python/docs/integrations.md)
 - CrewAI, LlamaIndex, Agno, and smolagents:
-  [framework ownership](https://github.com/confident-ai/confident-trace/blob/main/python/docs/frameworks.md)
+  [framework ownership](https://github.com/confident-ai/deepeval-trace/blob/main/python/docs/frameworks.md)
 - LiteLLM, OpenRouter, Portkey, Bifrost, and TrueFoundry:
-  [Python gateway setup](https://github.com/confident-ai/confident-trace/blob/main/python/README.md#litellm)
+  [Python gateway setup](https://github.com/confident-ai/deepeval-trace/blob/main/python/README.md#litellm)
 
 ### TypeScript and JavaScript
 
 - Automatic setup and supported integrations:
-  [TypeScript automatic setup](https://github.com/confident-ai/confident-trace/blob/main/typescript/README.md#automatic-setup)
+  [TypeScript automatic setup](https://github.com/confident-ai/deepeval-trace/blob/main/typescript/README.md#automatic-setup)
 - OpenAI, Anthropic, and Google GenAI bundled/manual setup:
-  [manual provider integrations](https://github.com/confident-ai/confident-trace/blob/main/typescript/README.md#manual-provider-integrations)
+  [manual provider integrations](https://github.com/confident-ai/deepeval-trace/blob/main/typescript/README.md#manual-provider-integrations)
 - Vercel AI SDK:
-  [manual Vercel AI SDK integration](https://github.com/confident-ai/confident-trace/blob/main/typescript/README.md#manual-vercel-ai-sdk-integration)
+  [manual Vercel AI SDK integration](https://github.com/confident-ai/deepeval-trace/blob/main/typescript/README.md#manual-vercel-ai-sdk-integration)
 - Mastra:
-  [manual Mastra integration](https://github.com/confident-ai/confident-trace/blob/main/typescript/README.md#manual-mastra-integration)
+  [manual Mastra integration](https://github.com/confident-ai/deepeval-trace/blob/main/typescript/README.md#manual-mastra-integration)
 - LangChain and LangGraph:
-  [manual LangChain and LangGraph integration](https://github.com/confident-ai/confident-trace/blob/main/typescript/README.md#manual-langchain-and-langgraph-integration)
+  [manual LangChain and LangGraph integration](https://github.com/confident-ai/deepeval-trace/blob/main/typescript/README.md#manual-langchain-and-langgraph-integration)
 - OpenAI Agents:
-  [manual OpenAI Agents integration](https://github.com/confident-ai/confident-trace/blob/main/typescript/README.md#manual-openai-agents-integration)
+  [manual OpenAI Agents integration](https://github.com/confident-ai/deepeval-trace/blob/main/typescript/README.md#manual-openai-agents-integration)
 - LiteLLM, OpenRouter, Portkey, Bifrost, and TrueFoundry:
-  [TypeScript gateway setup](https://github.com/confident-ai/confident-trace/blob/main/typescript/README.md#litellm-proxy)
+  [TypeScript gateway setup](https://github.com/confident-ai/deepeval-trace/blob/main/typescript/README.md#litellm-proxy)
 
 If the application already owns a `TracerProvider`, keep that provider:
 

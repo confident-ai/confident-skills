@@ -66,7 +66,7 @@ VERIFY_TIMEOUT_SECONDS = 180
 BROWSERS = ("agent", "system", "manual")
 SAME_BROWSER = "Open handoffUrl in the same browser you used for sign-in."
 SAMPLES_URL = (
-    "https://raw.githubusercontent.com/confident-ai/confident-skills/main/"
+    "https://raw.githubusercontent.com/confident-ai/deepeval-skills/main/"
     "plugins/deepeval-onboard/skills/deepeval-onboard/assets/sample-traces.json"
 )
 

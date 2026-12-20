@@ -60,7 +60,7 @@ download the script to a temporary folder outside the project, never into it:
 
 ```sh
 curl -fsSL -o "${TMPDIR:-/tmp}/deepeval_onboard.py" \
-  https://raw.githubusercontent.com/confident-ai/confident-skills/main/plugins/deepeval-onboard/skills/deepeval-onboard/scripts/deepeval_onboard.py
+  https://raw.githubusercontent.com/confident-ai/deepeval-skills/main/plugins/deepeval-onboard/skills/deepeval-onboard/scripts/deepeval_onboard.py
 ```
 
 Read `references/instrument.md` from the same place
