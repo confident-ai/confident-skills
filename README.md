@@ -1,3 +1,8 @@
+> [!WARNING]
+> **The Confident AI skills are now the DeepEval skills.** Every plugin and skill in this repository was renamed from `confident-*` to `deepeval-*`, and the marketplace from `confident-skills` to `deepeval-skills`. The old names will be removed on **February 28, 2027**.
+>
+> **You lose no functionality by moving.** Every skill, reference and template is here under its new name with the same content. Only the install commands and the skill names change. See [how to migrate](#-the-confident-ai-skills-have-moved-to-deepeval-) below.
+
 <img src="assets/deepeval-skills-banner-radial-4s.svg" alt="DeepEval Skills: a moonlit observatory atrium where glowing trails from distant towers meet at one lit doorway, with roses in the foreground" width="100%" />
 
 # DeepEval Skills: Agent Skills for Confident AI
@@ -27,6 +32,50 @@ Prefer a prompt? Paste this into your agent instead. Nothing to install first:
 ```text
 Onboard me to Confident AI. Read and follow https://raw.githubusercontent.com/confident-ai/confident-skills/main/plugins/deepeval-onboard/skills/deepeval-onboard/SKILL.md
 ```
+
+## 📦 The Confident AI skills have moved to `deepeval-*`
+
+The marketplace is now `deepeval-skills` and each plugin and skill carries the
+`deepeval-` prefix. The old `confident-*` names will be removed on
+**February 28, 2027**, so please reinstall before then.
+
+**No functionality is lost.** Each skill moved over as it is, with its
+references and templates, and your `CONFIDENT_*` environment variables and the
+`confident-trace` and `confident-ai` SDKs are unchanged. Your agent keeps
+working once it has the new names:
+
+| | Before | Now |
+| --- | --- | --- |
+| Marketplace | `confident-skills` | `deepeval-skills` |
+| Onboarding | `confident-onboard` | `deepeval-onboard` |
+| Tracing | `confident-trace` plugin, `confident-tracing` skill | `deepeval-trace` |
+| OpenTelemetry | `confident-otel` | `deepeval-trace-otel` |
+| Langfuse migration | `confident-migrate-langfuse` | `deepeval-migrate-langfuse` |
+| Eval setup | `confident-eval-setup` | `deepeval-eval-setup` |
+| Agent handler | `confident-agent-handler` | `deepeval-agent-handler` |
+| Platform SDK | `confident-client` | `deepeval-client` |
+| Web app guides | `confident-platform`, `confident-failure-modes`, `confident-ai-connections` | `deepeval-platform`, `deepeval-failure-modes`, `deepeval-ai-connections` |
+
+In short, replace `confident-` with `deepeval-` in your install commands:
+
+```
+/plugin marketplace add confident-ai/confident-skills
+/plugin install deepeval-trace@deepeval-skills
+```
+
+```bash
+npx skills add confident-ai/confident-skills --skill "deepeval-trace"
+```
+
+If a plugin is still installed under its old name, uninstall it first:
+`/plugin uninstall confident-trace@confident-skills`, then
+`/plugin marketplace remove confident-skills`. Static copies made with
+`npx skills add` keep working as they are.
+
+Each old skill path keeps a short stub until the removal date, so a pasted
+prompt or bookmark that points at a `confident-*` SKILL.md still lands on the
+right skill. The repository address `confident-ai/confident-skills` does not
+change.
 
 ## What it does
 

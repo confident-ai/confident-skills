@@ -36,4 +36,4 @@ or, in Claude Code:
 /plugin install deepeval-client@deepeval-skills
 ```
 
-This stub stays for a while so old links keep resolving. It is not kept up to date.
+This stub stays until **February 28, 2027** so old links keep resolving. It is not kept up to date.
