@@ -1,36 +1,36 @@
 {
-  "name": "confident-skills",
+  "name": "deepeval-skills",
   "owner": {
     "name": "Confident AI",
     "email": "open-source@confident-ai.com"
   },
   "metadata": {
-    "description": "Confident AI agent skills for onboarding, AI tracing, eval setup, and the Confident AI API. For Cursor."
+    "description": "DeepEval agent skills for onboarding, AI tracing, eval setup, and the Confident AI API. For Cursor."
   },
   "plugins": [
     {
-      "name": "confident-onboard",
-      "source": "plugins/confident-onboard",
+      "name": "deepeval-onboard",
+      "source": "plugins/deepeval-onboard",
       "description": "Onboard to Confident AI from your coding agent: sign in through the browser, save the API key without exposing it, add tracing, run your app on a batch of inputs, and confirm the traces arrived."
     },
     {
-      "name": "confident-trace",
-      "source": "plugins/confident-trace",
+      "name": "deepeval-trace",
+      "source": "plugins/deepeval-trace",
       "description": "Skills for instrumenting AI applications with the confident-trace SDK, exporting raw OpenTelemetry traces to Confident AI, and migrating from Langfuse."
     },
     {
-      "name": "confident-client",
-      "source": "plugins/confident-client",
+      "name": "deepeval-client",
+      "source": "plugins/deepeval-client",
       "description": "Skills for managing Confident AI organizations, projects, members, roles, governance policies, and API keys with the confident-ai SDK."
     },
     {
-      "name": "confident-eval-setup",
-      "source": "plugins/confident-eval-setup",
+      "name": "deepeval-eval-setup",
+      "source": "plugins/deepeval-eval-setup",
       "description": "Skills for getting an LLM app ready to evaluate on Confident AI: create and verify an AI connection over the Confident AI MCP server, connect an app with no endpoint through the Confident Agent's handler mode, and upload a dataset."
     },
     {
-      "name": "confident-platform",
-      "source": "plugins/confident-platform",
+      "name": "deepeval-platform",
+      "source": "plugins/deepeval-platform",
       "description": "Skills for using the Confident AI web app: find out why an AI app is failing with failure modes, and what each control on the page does."
     }
   ]

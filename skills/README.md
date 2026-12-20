@@ -1,8 +1,8 @@
 # Platform skills
 
 Skills that teach how to use the Confident AI web app, rather than one SDK,
-live in the `confident-platform` plugin, under
-[`plugins/confident-platform/skills/`](../plugins/confident-platform/skills).
+live in the `deepeval-platform` plugin, under
+[`plugins/deepeval-platform/skills/`](../plugins/deepeval-platform/skills).
 They are installed like every other skill in this repository.
 
 They are generated, not written here. Each one is rendered from the web app's

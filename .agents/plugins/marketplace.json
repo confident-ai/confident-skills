@@ -1,14 +1,14 @@
 {
-  "name": "confident-skills",
+  "name": "deepeval-skills",
   "interface": {
-    "displayName": "Confident AI Skills"
+    "displayName": "DeepEval Skills"
   },
   "plugins": [
     {
-      "name": "confident-onboard",
+      "name": "deepeval-onboard",
       "source": {
         "source": "local",
-        "path": "./plugins/confident-onboard"
+        "path": "./plugins/deepeval-onboard"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -17,10 +17,10 @@
       "category": "Developer Tools"
     },
     {
-      "name": "confident-trace",
+      "name": "deepeval-trace",
       "source": {
         "source": "local",
-        "path": "./plugins/confident-trace"
+        "path": "./plugins/deepeval-trace"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -29,10 +29,10 @@
       "category": "Developer Tools"
     },
     {
-      "name": "confident-client",
+      "name": "deepeval-client",
       "source": {
         "source": "local",
-        "path": "./plugins/confident-client"
+        "path": "./plugins/deepeval-client"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -41,10 +41,10 @@
       "category": "Developer Tools"
     },
     {
-      "name": "confident-eval-setup",
+      "name": "deepeval-eval-setup",
       "source": {
         "source": "local",
-        "path": "./plugins/confident-eval-setup"
+        "path": "./plugins/deepeval-eval-setup"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -53,10 +53,10 @@
       "category": "Developer Tools"
     },
     {
-      "name": "confident-platform",
+      "name": "deepeval-platform",
       "source": {
         "source": "local",
-        "path": "./plugins/confident-platform"
+        "path": "./plugins/deepeval-platform"
       },
       "policy": {
         "installation": "AVAILABLE",
