@@ -7,16 +7,16 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PLUGINS = {
-    "confident-onboard",
-    "confident-trace",
-    "confident-client",
-    "confident-eval-setup",
-    "confident-platform",
+    "deepeval-onboard",
+    "deepeval-trace",
+    "deepeval-client",
+    "deepeval-eval-setup",
+    "deepeval-platform",
 }
 # Its skills teach the web app itself. They are generated from the app's own
 # description of its pages, so each says so, along with what to ask for and
 # which surfaces of the app it covers.
-PLATFORM_PLUGIN = "confident-platform"
+PLATFORM_PLUGIN = "deepeval-platform"
 COVERS_ENTRY = re.compile(r"^surface:[a-z0-9]+(-[a-z0-9]+)*$")
 MARKETPLACES = [
     ".claude-plugin/marketplace.json",
@@ -24,7 +24,6 @@ MARKETPLACES = [
     ".agents/plugins/marketplace.json",
 ]
 MANIFESTS = [".claude-plugin/plugin.json", ".cursor-plugin/plugin.json", ".codex-plugin/plugin.json"]
-BANNED_WORD = "deep" + "eval"
 
 errors = []
 
@@ -136,15 +135,6 @@ for name in sorted(PLUGINS):
 for path in sorted((ROOT / "plugins" / PLATFORM_PLUGIN).glob("skills/*/SKILL.md")):
     check_platform_skill(path)
 
-for path in ROOT.rglob("*"):
-    if ".git" in path.parts or not path.is_file():
-        continue
-    try:
-        text = path.read_text()
-    except (UnicodeDecodeError, OSError):
-        continue
-    if BANNED_WORD in text.lower():
-        errors.append(f"{path.relative_to(ROOT)}: mentions a separate product")
 
 if errors:
     print("\n".join(errors))

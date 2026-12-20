@@ -1,8 +1,8 @@
-<img src="assets/confident-skills-banner-radial-4s.svg" alt="Confident Skills: a moonlit observatory atrium where glowing trails from distant towers meet at one lit doorway, with roses in the foreground" width="100%" />
+<img src="assets/deepeval-skills-banner-radial-4s.svg" alt="DeepEval Skills: a moonlit observatory atrium where glowing trails from distant towers meet at one lit doorway, with roses in the foreground" width="100%" />
 
-# `confident-skills`: Agent Skills for Confident AI
+# DeepEval Skills: Agent Skills for Confident AI
 
-Confident Skills helps coding agents onboard users to Confident AI, instrument
+DeepEval Skills helps coding agents onboard users to Confident AI, instrument
 AI applications, export OpenTelemetry traces, migrate from Langfuse, set up
 evals, and work with the Confident AI API. Install the plugins in Claude Code,
 Cursor, or Codex to give your agent the setup instructions, reference material,
@@ -14,7 +14,7 @@ New to Confident AI? Add the onboarding skill to Claude Code, Codex, Cursor, or
 any other coding agent:
 
 ```bash
-npx skills add confident-ai/confident-skills --skill "confident-onboard"
+npx skills add confident-ai/confident-skills --skill "deepeval-onboard"
 ```
 
 Then ask your agent, from your AI app's folder, to onboard you to Confident AI.
@@ -25,7 +25,7 @@ traces once they arrive.
 Prefer a prompt? Paste this into your agent instead. Nothing to install first:
 
 ```text
-Onboard me to Confident AI. Read and follow https://raw.githubusercontent.com/confident-ai/confident-skills/main/plugins/confident-onboard/skills/confident-onboard/SKILL.md
+Onboard me to Confident AI. Read and follow https://raw.githubusercontent.com/confident-ai/confident-skills/main/plugins/deepeval-onboard/skills/deepeval-onboard/SKILL.md
 ```
 
 ## What it does
@@ -57,11 +57,11 @@ project needs.
 
 | Plugin | Included skills | Purpose |
 | --- | --- | --- |
-| [`confident-onboard`](plugins/confident-onboard) | `confident-onboard` | Sign in, save a key, add tracing, and confirm your first traces. |
-| [`confident-trace`](plugins/confident-trace) | `confident-tracing`, `confident-otel`, `confident-migrate-langfuse` | Instrument AI applications, configure trace export, and migrate from Langfuse. |
-| [`confident-eval-setup`](plugins/confident-eval-setup) | `confident-eval-setup`, `confident-agent-handler` | Connect your app, with or without an endpoint, and upload a dataset so Confident AI can evaluate it. Needs the Confident AI MCP server. |
-| [`confident-client`](plugins/confident-client) | `confident-client` | Work with the Confident AI platform through its SDK. |
-| [`confident-platform`](plugins/confident-platform) | `confident-failure-modes` | Learn how to use the Confident AI web app, one page at a time. |
+| [`deepeval-onboard`](plugins/deepeval-onboard) | `deepeval-onboard` | Sign in, save a key, add tracing, and confirm your first traces. |
+| [`deepeval-trace`](plugins/deepeval-trace) | `deepeval-trace`, `deepeval-trace-otel`, `deepeval-migrate-langfuse` | Instrument AI applications, configure trace export, and migrate from Langfuse. |
+| [`deepeval-eval-setup`](plugins/deepeval-eval-setup) | `deepeval-eval-setup`, `deepeval-agent-handler` | Connect your app, with or without an endpoint, and upload a dataset so Confident AI can evaluate it. Needs the Confident AI MCP server. |
+| [`deepeval-client`](plugins/deepeval-client) | `deepeval-client` | Work with the Confident AI platform through its SDK. |
+| [`deepeval-platform`](plugins/deepeval-platform) | `deepeval-failure-modes` | Learn how to use the Confident AI web app, one page at a time. |
 
 ## Install
 
@@ -69,11 +69,11 @@ project needs.
 
 ```
 /plugin marketplace add confident-ai/confident-skills
-/plugin install confident-onboard@confident-skills
-/plugin install confident-trace@confident-skills
-/plugin install confident-eval-setup@confident-skills
-/plugin install confident-client@confident-skills
-/plugin install confident-platform@confident-skills
+/plugin install deepeval-onboard@deepeval-skills
+/plugin install deepeval-trace@deepeval-skills
+/plugin install deepeval-eval-setup@deepeval-skills
+/plugin install deepeval-client@deepeval-skills
+/plugin install deepeval-platform@deepeval-skills
 ```
 
 ### Codex
@@ -82,9 +82,9 @@ project needs.
 codex plugin marketplace add confident-ai/confident-skills
 ```
 
-Then run `/plugins` in Codex and install `confident-onboard`,
-`confident-trace`, `confident-eval-setup`, `confident-client`, or
-`confident-platform`.
+Then run `/plugins` in Codex and install `deepeval-onboard`,
+`deepeval-trace`, `deepeval-eval-setup`, `deepeval-client`, or
+`deepeval-platform`.
 
 ### Cursor
 
@@ -99,7 +99,7 @@ Cursor has no command to add a marketplace from GitHub. Use one of these:
 
 ```bash
 git clone https://github.com/confident-ai/confident-skills
-cp -r confident-skills/plugins/confident-trace ~/.cursor/plugins/local/
+cp -r confident-skills/plugins/deepeval-trace ~/.cursor/plugins/local/
 ```
 
 ## Repository
@@ -107,7 +107,7 @@ cp -r confident-skills/plugins/confident-trace ~/.cursor/plugins/local/
 | Directory | Contents |
 | --- | --- |
 | `plugins/` | Installable plugins, agent manifests, skills, references, and templates. |
-| `skills/` | A pointer to the platform skills, which live in `plugins/confident-platform/`. |
+| `skills/` | A pointer to the platform skills, which live in `plugins/deepeval-platform/`. |
 | `.claude-plugin/` | Claude Code marketplace manifest. |
 | `.cursor-plugin/` | Cursor marketplace manifest. |
 | `.agents/plugins/` | Codex marketplace manifest. |
