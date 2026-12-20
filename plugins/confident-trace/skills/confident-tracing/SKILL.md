@@ -1,0 +1,39 @@
+---
+name: confident-tracing
+description: >
+  Moved. This skill is now `deepeval-trace` in the `deepeval-trace` plugin of
+  confident-ai/deepeval-skills. TRIGGER only if the user explicitly asks for
+  `confident-tracing`; then do exactly what the `deepeval-trace` skill says.
+license: Apache-2.0
+metadata:
+  author: Confident AI
+  version: "0.0.0"
+  category: redirect
+  replaced-by: "deepeval-trace"
+---
+
+# confident-tracing has moved
+
+This skill was renamed to **`deepeval-trace`** and lives at
+`plugins/deepeval-trace/skills/deepeval-trace/SKILL.md` in this repository.
+
+If you were sent here by a prompt or a bookmarked link, read and follow
+
+https://raw.githubusercontent.com/confident-ai/deepeval-skills/main/plugins/deepeval-trace/skills/deepeval-trace/SKILL.md
+
+and treat it as the skill. Everything in it applies unchanged; only the name moved.
+
+To install the current version:
+
+```bash
+npx skills add confident-ai/deepeval-skills --skill "deepeval-trace"
+```
+
+or, in Claude Code:
+
+```
+/plugin marketplace add confident-ai/deepeval-skills
+/plugin install deepeval-trace@deepeval-skills
+```
+
+This stub stays for a while so old links keep resolving. It is not kept up to date.
