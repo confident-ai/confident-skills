@@ -2,7 +2,7 @@
 name: confident-migrate-langfuse
 description: >
   Moved. This skill is now `deepeval-migrate-langfuse` in the `deepeval-trace` plugin of
-  confident-ai/deepeval-skills. TRIGGER only if the user explicitly asks for
+  confident-ai/confident-skills. TRIGGER only if the user explicitly asks for
   `confident-migrate-langfuse`; then do exactly what the `deepeval-migrate-langfuse` skill says.
 license: Apache-2.0
 metadata:
@@ -19,20 +19,20 @@ This skill was renamed to **`deepeval-migrate-langfuse`** and lives at
 
 If you were sent here by a prompt or a bookmarked link, read and follow
 
-https://raw.githubusercontent.com/confident-ai/deepeval-skills/main/plugins/deepeval-trace/skills/deepeval-migrate-langfuse/SKILL.md
+https://raw.githubusercontent.com/confident-ai/confident-skills/main/plugins/deepeval-trace/skills/deepeval-migrate-langfuse/SKILL.md
 
 and treat it as the skill. Everything in it applies unchanged; only the name moved.
 
 To install the current version:
 
 ```bash
-npx skills add confident-ai/deepeval-skills --skill "deepeval-migrate-langfuse"
+npx skills add confident-ai/confident-skills --skill "deepeval-migrate-langfuse"
 ```
 
 or, in Claude Code:
 
 ```
-/plugin marketplace add confident-ai/deepeval-skills
+/plugin marketplace add confident-ai/confident-skills
 /plugin install deepeval-trace@deepeval-skills
 ```
 
