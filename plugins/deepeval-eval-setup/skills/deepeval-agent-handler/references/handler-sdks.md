@@ -109,7 +109,7 @@ Go has no `--handler` flag. Register the handler in code with
 `confidentagent.Handler` and start the agent from the program's own `main`.
 
 ```bash
-go get github.com/confident-ai/deepeval-agent/go
+go get github.com/confident-ai/confident-agent/go
 ```
 
 ```go
@@ -118,7 +118,7 @@ package main
 import (
     "log"
 
-    confidentagent "github.com/confident-ai/deepeval-agent/go"
+    confidentagent "github.com/confident-ai/confident-agent/go"
 )
 
 func main() {

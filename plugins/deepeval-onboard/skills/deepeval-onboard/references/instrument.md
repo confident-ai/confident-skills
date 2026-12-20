@@ -8,9 +8,9 @@ Read before you write, and do not invent an API. Every name below comes from
 the `confident-trace` documentation, and its README is the authority when
 anything here is unclear:
 
-- Python: https://github.com/confident-ai/deepeval-trace/blob/main/python/README.md
+- Python: https://github.com/confident-ai/confident-trace/blob/main/python/README.md
 - TypeScript and JavaScript:
-  https://github.com/confident-ai/deepeval-trace/blob/main/typescript/README.md
+  https://github.com/confident-ai/confident-trace/blob/main/typescript/README.md
 
 ## Boundaries
 

@@ -14,7 +14,7 @@ New to Confident AI? Add the onboarding skill to Claude Code, Codex, Cursor, or
 any other coding agent:
 
 ```bash
-npx skills add confident-ai/deepeval-skills --skill "deepeval-onboard"
+npx skills add confident-ai/confident-skills --skill "deepeval-onboard"
 ```
 
 Then ask your agent, from your AI app's folder, to onboard you to Confident AI.
@@ -25,7 +25,7 @@ traces once they arrive.
 Prefer a prompt? Paste this into your agent instead. Nothing to install first:
 
 ```text
-Onboard me to Confident AI. Read and follow https://raw.githubusercontent.com/confident-ai/deepeval-skills/main/plugins/deepeval-onboard/skills/deepeval-onboard/SKILL.md
+Onboard me to Confident AI. Read and follow https://raw.githubusercontent.com/confident-ai/confident-skills/main/plugins/deepeval-onboard/skills/deepeval-onboard/SKILL.md
 ```
 
 ## What it does
@@ -33,7 +33,7 @@ Onboard me to Confident AI. Read and follow https://raw.githubusercontent.com/co
 - **Onboarding:** sign in, choose or create a project, save the key, add
   tracing, and see your first traces, all from your coding agent.
 - **AI tracing:** add the
-  [`confident-trace`](https://github.com/confident-ai/deepeval-trace) SDK to
+  [`confident-trace`](https://github.com/confident-ai/confident-trace) SDK to
   your application, using supported integrations and custom spans.
 - **OpenTelemetry setup:** configure your application's OpenTelemetry SDK to
   send traces to Confident AI over OTLP/HTTP.
@@ -68,7 +68,7 @@ project needs.
 ### Claude Code
 
 ```
-/plugin marketplace add confident-ai/deepeval-skills
+/plugin marketplace add confident-ai/confident-skills
 /plugin install deepeval-onboard@deepeval-skills
 /plugin install deepeval-trace@deepeval-skills
 /plugin install deepeval-eval-setup@deepeval-skills
@@ -79,7 +79,7 @@ project needs.
 ### Codex
 
 ```bash
-codex plugin marketplace add confident-ai/deepeval-skills
+codex plugin marketplace add confident-ai/confident-skills
 ```
 
 Then run `/plugins` in Codex and install `deepeval-onboard`,
@@ -92,13 +92,13 @@ Cursor has no command to add a marketplace from GitHub. Use one of these:
 
 - **Teams and Enterprise:** an admin opens Dashboard, then Plugins & MCPs,
   then Team Marketplaces. Choose Add Marketplace, then Import from Repo, and
-  paste `https://github.com/confident-ai/deepeval-skills`. Team members
+  paste `https://github.com/confident-ai/confident-skills`. Team members
   install the plugins from Customize in the sidebar.
 - **Local:** copy a plugin folder into `~/.cursor/plugins/local/`, then run
   Developer: Reload Window.
 
 ```bash
-git clone https://github.com/confident-ai/deepeval-skills
+git clone https://github.com/confident-ai/confident-skills
 cp -r confident-skills/plugins/deepeval-trace ~/.cursor/plugins/local/
 ```
 
