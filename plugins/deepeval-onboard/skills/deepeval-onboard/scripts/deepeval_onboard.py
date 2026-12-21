@@ -774,15 +774,29 @@ def cmd_labels(args):
 # ---------------------------------------------------------------- main
 
 
+def add_shared_options(parser, suppress_defaults=False):
+    """--project-dir, --region and --api-url. With suppress_defaults, an option
+    left out sets nothing, so it cannot reset a value given before the command."""
+
+    def default(value):
+        return argparse.SUPPRESS if suppress_defaults else value
+
+    parser.add_argument("--project-dir", default=default("."), help="the application's folder (default: .)")
+    parser.add_argument("--region", choices=sorted(API_URLS), default=default("us"), help="data region for a new sign-in")
+    parser.add_argument("--api-url", default=default(None), help="override the API base URL (self-hosted)")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    parser.add_argument("--project-dir", default=".", help="the application's folder (default: .)")
-    parser.add_argument("--region", choices=sorted(API_URLS), default="us", help="data region for a new sign-in")
-    parser.add_argument("--api-url", help="override the API base URL (self-hosted)")
+    add_shared_options(parser)
+    # SKILL.md puts these options after the command (`login --region eu`), so
+    # every command accepts them there as well as before it.
+    shared = argparse.ArgumentParser(add_help=False)
+    add_shared_options(shared, suppress_defaults=True)
     sub = parser.add_subparsers(dest="command", required=True)
 
-    sub.add_parser("check-key")
-    login = sub.add_parser("login")
+    sub.add_parser("check-key", parents=[shared])
+    login = sub.add_parser("login", parents=[shared])
     login.add_argument(
         "--browser",
         choices=BROWSERS,
@@ -792,17 +806,17 @@ def main():
     login.add_argument("--no-browser", action="store_true", help="same as --browser manual")
     login.add_argument("--org-id")
     login.add_argument("--proj-id")
-    wait = sub.add_parser("wait")
+    wait = sub.add_parser("wait", parents=[shared])
     wait.add_argument("--timeout", type=int, default=WAIT_SLICE_SECONDS)
-    complete = sub.add_parser("complete")
+    complete = sub.add_parser("complete", parents=[shared])
     complete.add_argument("--project-id")
     complete.add_argument("--answers", help="JSON object, or @file containing one")
-    labels = sub.add_parser("labels")
+    labels = sub.add_parser("labels", parents=[shared])
     labels.add_argument("--file", required=True, help='JSON array of {"name", "description"}, or @file containing one')
-    seed = sub.add_parser("seed")
+    seed = sub.add_parser("seed", parents=[shared])
     seed.add_argument("--file", help="sample traces file (default: the bundled one, else GitHub)")
     seed.add_argument("--otel-url", help=argparse.SUPPRESS)
-    verify = sub.add_parser("verify")
+    verify = sub.add_parser("verify", parents=[shared])
     verify.add_argument("--since", help="ISO time; default: when the key was saved")
     verify.add_argument("--expect", type=int, default=7, help="stop early at this many traces")
     verify.add_argument("--timeout", type=int, default=VERIFY_TIMEOUT_SECONDS)
